@@ -6,3 +6,4 @@ the practical reality of testing this idea, begins with pretraining, is it even 
 secondly, can an LLM's native pattern recognition make the needed connections between domains?
 3rdly, can a specialized MDE model beat a standard model at this task, and how does other stack up to a mixture of expert model.
 4thly, if/when "novel" discoveries are made, what model, makes the most in quality and quanity? MDE, MoE, or native trained models?
+/OLD
