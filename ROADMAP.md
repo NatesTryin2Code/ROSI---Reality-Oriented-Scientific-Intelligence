@@ -8,12 +8,13 @@ stages complete when their exit criteria are met, not on a calendar.
 
 **Goal:** Make the project legible and open to contributors.
 
-- [ ] Add LICENSE (CC BY 4.0 for documents)
-- [ ] Add CONTRIBUTING.md
-- [ ] Add this ROADMAP.md
-- [ ] Fix file naming (`Multi Domain Expertise` → `Multi-Domain-Expertise.md`)
-- [ ] Add authors/intent section to README
-- [ ] Convert "Supporting Research Concepts" entries into linked documents
+- [x] Add LICENSE (CC BY 4.0 for documents)
+- [x] Add CONTRIBUTING.md
+- [x] Add this ROADMAP.md
+- [ ] Rename `Multi Domain Expertise` → `Multi-Domain-Expertise.md` and replace with the expanded version
+- [x] Add authors/intent section to README
+- [x] Convert "Supporting Research Concepts" entries into linked documents
+- [x] Add Disclosure Review Protocol (§2.1) to Foundational Principles
 
 **Exit criteria:** A stranger can land on the repo and know what it
 is, how to contribute, and under what terms.
@@ -25,10 +26,12 @@ enough to build or test.
 
 - [ ] MDE: decide what it *is* — one model trained across domains, an
       orchestrator over domain-specialists, or a training-data strategy?
-      Write the definition.
-- [ ] MDE: draft the evaluation plan (see open questions below).
+      Write the definition. (Draft exists in Multi-Domain-Expertise.md;
+      needs review.)
+- [ ] MDE: draft the evaluation plan (see "The measurement problem").
 - [ ] AIP: draft the full protocol document from the technical sketch —
       roles, phases, adjudication criteria, termination conditions.
+      (Draft exists in AIP.md; needs review.)
 - [ ] AIP: specify the independence requirements (what makes Red and
       Blue genuinely different?).
 - [ ] Identify the measurement problem: how will "novel discovery"
@@ -82,3 +85,5 @@ Tracked as issues:
 - What is the minimum viable independence for AIP advocates?
 - What should trigger escalation from in-repo review to the Disclosure
   Review Panel once findings are real rather than hypothetical?
+- Verify the Riemann/LEAN motivating example in Multi-Domain-Expertise.md
+  and replace the citation-needed flag with a proper source.

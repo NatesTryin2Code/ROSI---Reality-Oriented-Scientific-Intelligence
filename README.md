@@ -1,4 +1,4 @@
-7# ROSI---Reality-Oriented-Scientific-Intelligence
+# ROSI---Reality-Oriented-Scientific-Intelligence
 An open research initiative exploring Reality-Oriented Scientific Intelligence (ROSI): an ethical, interdisciplinary framework for advancing scientific discovery, cross-domain reasoning, and the responsible development of artificial intelligence.
 
 
@@ -6,10 +6,10 @@ An open research initiative exploring Reality-Oriented Scientific Intelligence (
 
 ROSI: Reality-Oriented Scientific Intelligence
 
-Foundational Principles — Draft v0.1
+Foundational Principles — Draft v0.2
 
-Status: Initial public draft
-Version: 0.1
+Status: Public draft with disclosure protocol
+Version: 0.2
 Project stage: Conceptual development and research proposal
 Purpose: Establish the foundational scientific, ethical, and philosophical principles intended to guide the development of Reality-Oriented Scientific Intelligence (ROSI).
 
@@ -160,6 +160,34 @@ The desired relationship is one of assistance, mutual respect, stewardship, and 
 
 ---
 
+2.1 Disclosure Review Protocol
+
+Principles I and III commit ROSI to openness, while permitting narrow, temporary restrictions when disclosure presents a credible and substantial risk of harm. This section describes the mechanism that arbitrates between them. Without such a mechanism, "independent review" is an intention, not a safeguard — and the decision defaults to whoever holds power at the time.
+
+Trigger. A disclosure restriction may be proposed only when a credible, specific pathway to substantial harm has been identified — not on the basis of general caution, institutional interest, or reputational concern.
+
+The review body. Disclosure decisions are made by a standing Disclosure Review Panel with the following properties:
+
+- No member may be employed by, funded by, or represent any party with a financial or institutional interest in the outcome.
+- Membership spans multiple disciplines and, where possible, multiple jurisdictions and institutions, so that no single authority can dominate.
+- Decisions require a supermajority, with dissent recorded.
+- Panel members serve fixed, staggered terms and cannot be removed for reaching conclusions inconvenient to any government, corporation, or institution.
+
+The two-tier rule. Restrictions distinguish knowledge from application:
+
+1. Scientific findings, their implications, and their reasoning are disclosed to the greatest extent compatible with safety. Concealing the existence of a verified discovery about reality is presumed impermissible.
+2. Only operational details that materially enable harm may be restricted — and only as narrowly as possible, with documentation of what was withheld and why.
+
+Sunset. Every restriction carries an expiration date. Renewal requires re-justification before the panel, not mere continuation.
+
+Partial transparency. Even under restriction, the following are always public: the fact that a restriction exists, its scope, its review body, its justification to the greatest extent compatible with safety, and its expiration date. Secret restrictions on the existence of restrictions are prohibited.
+
+Appeal. Any party may petition the panel to review a standing restriction. Grounds include new evidence about actual harm, evidence that the harm pathway was overstated, and passage of the sunset date.
+
+A worked example. A discovery reveals a novel pathogen mechanism. The finding that the mechanism exists, its scientific implications, and the general classes of mitigation are disclosed. Specific enabling details — precise sequences, protocols, or conditions required for assembly — may be restricted by the panel, narrowly, with a sunset. What may never be restricted: the fact that the discovery was made.
+
+---
+
 3. Supporting Research Concepts
 
 The foundational principles above describe the intended purpose and ethical commitments of ROSI. Several related research concepts may contribute to making this vision technically achievable.
@@ -180,6 +208,8 @@ What insights might materials science contribute to macroeconomics? What might b
 
 The objective is not simply to associate concepts from different fields, but to identify, validate, and apply genuine structural relationships.
 
+See [Multi-Domain-Expertise.md](Multi-Domain-Expertise.md) for the working definition, research program, and evaluation plan.
+
 Adversarial Intellectual Pluralism (AIP)
 
 AIP explores the use of multiple independent reasoning processes to improve scientific reliability.
@@ -191,6 +221,8 @@ The objective is not disagreement for its own sake.
 It is to reduce shared assumptions, expose errors, identify weaknesses, and improve the reliability of conclusions.
 
 Intellectual disagreement should be productive, evidence-oriented, and capable of resolution through further investigation.
+
+See [AIP.md](AIP.md) for the full protocol sketch, independence requirements, and known failure modes.
 
 Reality-Oriented Scientific Intelligence (ROSI)
 
@@ -267,8 +299,7 @@ The intention is to develop a framework that can withstand rigorous examination,
 
 The objective is not simply to build a more intelligent system. It is to help establish the foundations for a form of scientific intelligence worthy of the future it may help create.
 
-
-* * *
+---
 
 7. Authors and Intent
 
