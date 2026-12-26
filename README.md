@@ -1,4 +1,4 @@
-# ROSI---Reality-Oriented-Scientific-Intelligence
+7# ROSI---Reality-Oriented-Scientific-Intelligence
 An open research initiative exploring Reality-Oriented Scientific Intelligence (ROSI): an ethical, interdisciplinary framework for advancing scientific discovery, cross-domain reasoning, and the responsible development of artificial intelligence.
 
 
@@ -266,3 +266,24 @@ Constructive criticism is welcome, particularly regarding:
 The intention is to develop a framework that can withstand rigorous examination, including criticism of its assumptions and the intentions of its authors.
 
 The objective is not simply to build a more intelligent system. It is to help establish the foundations for a form of scientific intelligence worthy of the future it may help create.
+
+
+* * *
+
+7. Authors and Intent
+
+ROSI was founded by Nathan (github.com/NatesTryin2Code) as an
+independent, open research initiative. It has no institutional
+affiliation, funding source, or commercial interest, and is not
+associated with any government, corporation, or university.
+
+The author's intent in creating ROSI is stated openly so that it can be
+examined: to explore whether artificial intelligence can be directed
+toward the expansion of scientific knowledge under serious ethical
+commitments — and to do so in the open, where the framework's
+assumptions, including the author's own, are subject to public
+criticism.
+
+Statements of intent are evidence, not guarantees. The principles in
+this document are designed to remain binding even if the author's
+interests change.
